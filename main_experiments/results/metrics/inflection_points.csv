@@ -1,0 +1,4 @@
+Architecture,Inflection (scenes),IoU at inflection,Best IoU (200 scenes)
+U-Net,5,0.9085,0.9835
+SegNet,5,0.8953,0.9845
+DeepLabv3+,5,0.9700,0.9830
